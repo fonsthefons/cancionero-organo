@@ -6,6 +6,11 @@ song_tags:
   misa:
     - comunion
   latin: []
+melody: |
+  K:Bm
+  M:4/4
+  L:1/8
+  B,2 "Bm"D2 F2 F2 | F2 E2 "Em"G2 F2 | E2 "Bm"D6 |
 ---
 
       Bm       Em    Bm

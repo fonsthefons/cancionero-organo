@@ -6,6 +6,11 @@ song_tags:
   misa:
     - entrada
   espanol: []
+melody: |
+  K:C
+  M:4/4
+  L:1/8
+  CD | "C"E4 E3 C | "G"A2 G4 AB | "Am"c2 c4 BA | "Em"B2 B4 AG |
 ---
 
 **
