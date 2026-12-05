@@ -612,6 +612,22 @@ body.drawer-open {
     font-size: 1rem;
 }
 
+.horas-session {
+    margin-left: 8px;
+    padding: 2px 8px;
+    min-height: 0;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    vertical-align: middle;
+}
+
+@media (pointer: coarse) {
+    .horas-session {
+        min-height: 36px;
+        padding: 6px 10px;
+    }
+}
+
 .subtag-index {
     padding-left: 1em;
 }
@@ -1243,6 +1259,7 @@ body.tour-on .drawer .nav {
     .controls,
     .formula-pick,
     .syllables-toggle,
+    .horas-session,
     .print-dialog {
         display: none !important;
     }
@@ -1312,17 +1329,17 @@ body.tour-on .drawer .nav {
         display: block !important;
     }
 }
-.k0{background:hsl(330 70% 70%)}
-.k1{background:hsl(345 70% 80%)}
-.k2{background:hsl(315 70% 80%)}
-.k3{background:hsl(315 70% 87%)}
-.k4{background:hsl(345 70% 87%)}
-.k5{background:hsl(315 70% 93%)}
-.k6{background:hsl(315 70% 87%)}
-.k7{background:hsl(240 70% 70%)}
-.k8{background:hsl(90 70% 70%)}
-.k9{background:hsl(120 70% 70%)}
-.k10{background:hsl(90 70% 70%)}
+.k0{background:hsl(60 70% 70%)}
+.k1{background:hsl(75 70% 80%)}
+.k2{background:hsl(45 70% 80%)}
+.k3{background:hsl(45 70% 87%)}
+.k4{background:hsl(75 70% 87%)}
+.k5{background:hsl(45 70% 93%)}
+.k6{background:hsl(45 70% 87%)}
+.k7{background:hsl(150 70% 70%)}
+.k8{background:hsl(270 70% 70%)}
+.k9{background:hsl(300 70% 70%)}
+.k10{background:hsl(270 70% 70%)}
 </style>
 </head>
 <body data-chords="show" data-columns="1" data-theme="auto" data-notation="letters">
@@ -1472,8 +1489,9 @@ body.tour-on .drawer .nav {
 <li><a href="#song-entrada-como_el_padre_me_amo">9. Como el Padre me amó - popular</a></li>
 <li><a href="#song-comunion-hambre_de_dios">16. Hambre de Dios (200) - J. A. Espinosa</a></li>
 <li><a href="#song-comunion-oh_buen_jesus_leon">17. Oh buen Jesús (197) - H. León</a></li>
-<li><a href="#song-comunion-veni_veni_emmanuel">24. Veni, veni, Emmanuel - Tradicional (canto latino)</a></li>
-<li><a href="#song-yo_quiero_ser_tu_servidor_popular">25. Yo Quiero Ser Tu Servidor - popular</a></li>
+<li><a href="#song-tarde_te_ame_popular">24. Tarde te amé</a></li>
+<li><a href="#song-comunion-veni_veni_emmanuel">25. Veni, veni, Emmanuel - Tradicional (canto latino)</a></li>
+<li><a href="#song-yo_quiero_ser_tu_servidor_popular">26. Yo Quiero Ser Tu Servidor - popular</a></li>
 </ul>
 </details>
 </details>
@@ -1481,17 +1499,19 @@ body.tour-on .drawer .nav {
 <ul class="song-list">
 <li><a href="#song-anima_christi_marco_frisina">5. Anima Christi - Marco Frisina</a></li>
 <li><a href="#song-adoracion-cantemos_al_amor_de_los_amores">8. Cantemos al Amor de los amores (196) - Busca de Sagastizábal</a></li>
+<li><a href="#song-tarde_te_ame_popular">24. Tarde te amé</a></li>
 </ul>
 </details>
 <details class="tag-index" id="tag-espanol"><summary><h2>Español</h2></summary>
 <ul class="song-list">
 <li><a href="#song-entrada-bendigamos_a_cristo">7. Bendigamos a Cristo - Gilberto Ley Peña</a></li>
+<li><a href="#song-tarde_te_ame_popular">24. Tarde te amé</a></li>
 </ul>
 </details>
 <details class="tag-index" id="tag-latin"><summary><h2>Latin</h2></summary>
 <ul class="song-list">
 <li><a href="#song-anima_christi_marco_frisina">5. Anima Christi - Marco Frisina</a></li>
-<li><a href="#song-comunion-veni_veni_emmanuel">24. Veni, veni, Emmanuel - Tradicional (canto latino)</a></li>
+<li><a href="#song-comunion-veni_veni_emmanuel">25. Veni, veni, Emmanuel - Tradicional (canto latino)</a></li>
 </ul>
 </details>
 <details class="tag-index" id="tag-psalitre"><summary><h2>Psalitre</h2></summary>
@@ -1544,8 +1564,9 @@ body.tour-on .drawer .nav {
 <li><a href="#song-santo-santo_manzano">21. Santo (133) - M. Manzano</a></li>
 <li><a href="#song-santo-santo_palazon">22. Santo (138) - Palazón</a></li>
 <li><a href="#song-santo-santo_berthier">23. Santo (148) - J. Berthier</a></li>
-<li><a href="#song-comunion-veni_veni_emmanuel">24. Veni, veni, Emmanuel - Tradicional (canto latino)</a></li>
-<li><a href="#song-yo_quiero_ser_tu_servidor_popular">25. Yo Quiero Ser Tu Servidor - popular</a></li>
+<li><a href="#song-tarde_te_ame_popular">24. Tarde te amé</a></li>
+<li><a href="#song-comunion-veni_veni_emmanuel">25. Veni, veni, Emmanuel - Tradicional (canto latino)</a></li>
+<li><a href="#song-yo_quiero_ser_tu_servidor_popular">26. Yo Quiero Ser Tu Servidor - popular</a></li>
 </ul>
 </details>
 </section>
@@ -2280,8 +2301,35 @@ L:1/8
 <div class="verse"><div class="line-pair"><div class="chord-line">F <span class="sep">(</span>C<span class="sep">)</span> Dm       Bb <span class="sep">(</span>C<span class="sep">)</span> F</div>Hosanna en el cie -- lo.</div><div class="line-pair"><div class="chord-line">F <span class="sep">(</span>C<span class="sep">)</span> Dm       Bb <span class="sep">(</span>C<span class="sep">)</span> F</div>Hosanna en el cie -- lo.</div></div>
 </div>
 </article>
+<article class="song" id="song-tarde_te_ame_popular" data-title="Tarde te amé" data-key="Am" style="--chars: 41">
+<h3>24. Tarde te amé</h3>
+<p class="song-meta"><span class="meta-item song-key">Key: Am</span></p>
+<p class="pills"><span><i class="k0">Misa</i><i class="k6">Comunion</i></span><i class="k7">Adoracion</i><i class="k8">Español</i></p>
+<div class="controls">
+  <button class="switch" data-action="toggle-chords" aria-pressed="true">Chords</button>
+  <div class="stepper">
+    <button data-action="transpose-down" aria-label="Transpose down">−</button>
+    <button class="transpose-value" data-action="transpose-reset" aria-label="Reset transpose">0</button>
+    <button data-action="transpose-up" aria-label="Transpose up">+</button>
+  </div>
+  <button class="switch" data-action="toggle-columns" aria-pressed="false">Columns</button>
+  <div class="stepper">
+    <button data-action="song-text-smaller" aria-label="Smaller text">A−</button>
+    <button class="song-scale-value" data-action="song-text-reset" aria-label="Reset text size">100%</button>
+    <button data-action="song-text-bigger" aria-label="Bigger text">A+</button>
+  </div>
+  <button data-action="session-toggle" aria-pressed="false">+ Session</button>
+</div>
+<div class="lyrics">
+<div class="verse"><div class="line-pair"><div class="chord-line">Am       G     Em        Am</div>Tarde te amé, belleza infinita,</div><div class="line-pair"><div class="chord-line">F        Dm   G        C</div>tarde te amé, tarde te amé,</div><div class="line-pair"><div class="chord-line">  F               G                Am</div>belleza siempre antigua y siempre nueva.</div></div>
+<div class="verse"><div class="line-pair"><div class="chord-line">F       G           C     Em    Am</div>Y supe, Señor, que estabas en mi alma</div><div class="line-pair"><div class="chord-line">Dm          E      F      G</div>y yo estaba fuera, así te buscaba</div><div class="line-pair"><div class="chord-line"> C      Em   Am    Dm      E</div>mirando la belleza de lo creado.</div></div>
+<div class="verse"><div class="line-pair"><div class="chord-line">F            G          C     Em   Am</div>Tú estabas conmigo, mas yo buscaba fuera</div><div class="line-pair"><div class="chord-line">Dm             E    F      G</div>y no te encontraba, era un prisionero</div><div class="line-pair"><div class="chord-line"> C     Em   Am   Dm       E</div>de tus criaturas lejos de Ti.</div></div>
+<div class="verse"><div class="line-pair"><div class="chord-line">F               G         C     Em     Am</div>Señor, Tú me llamaste, tu voz a mí llegó</div><div class="line-pair"><div class="chord-line">Dm            E      F          G</div>curando mi sordera, con tu luz brillaste</div><div class="line-pair"><div class="chord-line">  C       Em   Am    Dm           E</div>cambiando mi ceguera en un resplandor.</div></div>
+<div class="verse"><div class="line-pair"><div class="chord-line">F              G      C    Em    Am</div>Hasta mí ha llegado aroma de tu gracia</div><div class="line-pair"><div class="chord-line">Dm        E       F            G</div>por fin respiré, Señor, yo te he gustado</div><div class="line-pair"><div class="chord-line">  C    Em     Am     Dm       E</div>siento hambre y sed, ansío tu paz.</div></div>
+</div>
+</article>
 <article class="song" id="song-comunion-veni_veni_emmanuel" data-title="Veni, veni, Emmanuel" data-autor="Tradicional (canto latino)" data-key="Bm" style="--chars: 30">
-<h3>24. Veni, veni, Emmanuel - Tradicional (canto latino)</h3>
+<h3>25. Veni, veni, Emmanuel - Tradicional (canto latino)</h3>
 <p class="song-meta"><span class="meta-item">Autor: Tradicional (canto latino)</span><span class="meta-item song-key">Key: Bm</span></p>
 <p class="pills"><span><i class="k0">Misa</i><i class="k6">Comunion</i></span><i class="k9">Latin</i></p>
 <div class="controls">
@@ -2317,7 +2365,7 @@ B,2 &quot;Bm&quot;D2 F2 F2 | F2 E2 &quot;Em&quot;G2 F2 | E2 &quot;Bm&quot;D6 |" 
 </div>
 </article>
 <article class="song" id="song-yo_quiero_ser_tu_servidor_popular" data-title="Yo Quiero Ser Tu Servidor" data-autor="popular" data-key="G" style="--chars: 32">
-<h3>25. Yo Quiero Ser Tu Servidor - popular</h3>
+<h3>26. Yo Quiero Ser Tu Servidor - popular</h3>
 <p class="song-meta"><span class="meta-item">Autor: popular</span><span class="meta-item">Capo: 0</span><span class="meta-item song-key">Key: G</span><a class="meta-item" href="https://open.spotify.com/track/17ciTNtUcQxJ5gRJuLtbNX?si=a0c8c30edc634d0d" target="_blank" rel="noopener">Spotify link</a></p>
 <p class="pills"><span><i class="k0">Misa</i><i class="k6">Comunion</i></span></p>
 <div class="controls">
@@ -2390,7 +2438,7 @@ const BOOK = {"storagePrefix": "cancionero-organo.", "notationSetting": true, "i
 
 const actionHandlers = {};
 
-// handler(button, song) — `song` is the enclosing .song element, or null.
+// handler(button, song, event) — `song` is the enclosing .song element, or null.
 function onAction(name, handler) {
     actionHandlers[name] = handler;
 }
@@ -2399,7 +2447,7 @@ document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-action]");
     if (!button) return;
     const handler = actionHandlers[button.dataset.action];
-    if (handler) handler(button, button.closest(".song"));
+    if (handler) handler(button, button.closest(".song"), event);
 });
 
 // Set the text of every button with this data-action (e.g. global toggles).
@@ -3502,6 +3550,14 @@ onAction("session-toggle", (button, song) => {
 });
 onAction("session-clear", () => {
     if (confirm("Clear the whole session?")) setSession([]);
+});
+onAction("session-load", (button, _song, event) => {
+    event.preventDefault();
+    const ids = [...new Set((button.dataset.songs || "").split(","))]
+        .filter((id) => document.getElementById(id)?.classList.contains("song"));
+    setSession(ids);
+    document.getElementById("session").open = true;
+    setDrawerOpen(true);
 });
 
 // Share: a link with ?session=id1,id2 that replaces the opener's session
